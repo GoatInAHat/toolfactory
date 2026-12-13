@@ -29,7 +29,7 @@ import { compact, configProperties, envName, kernelLaunch, mcpVerdict } from "./
  * lags the alpha line by weeks, so an unpinned install is neither current nor reproducible.
  * Renovate bumps this constant (`renovate.json` `customManagers`).
  */
-export const DSH_PIN = "0.1.2-alpha.5";
+export const DSH_PIN = "0.2.2-rc.5";
 
 export const HOST_DIR = "hosts/dsh";
 /** The patch file name `dsh.bundle.patch` points at; DSH's own convention for a Cordis overlay. */

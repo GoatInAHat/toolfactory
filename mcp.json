@@ -6,7 +6,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "toolfactory@0.4.12",
+        "toolfactory@0.4.13",
         "mcp"
       ]
     }
