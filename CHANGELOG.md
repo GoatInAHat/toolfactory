@@ -3,6 +3,7 @@
 ## 0.4.13
 
 - Refresh the web scaffold's pins to match the official shadcn and Vite output (lucide-react ^1.91.0, shadcn ^4.24.1, @fontsource-variable/geist ^5.3.1, @types/node ^26.6.6, @vitejs/plugin-react ^6.3.0, oxlint ^1.94.0, vite ^8.4.0); the web scaffold drift validator failed for every generated tool until then.
+- Move the dsh validator's pin to @deepseek-ai/dsh 0.2.2-rc.5 (npm's latest). 0.1.2-alpha.5 accepts any @deepseek-ai/cordis ^4.0.2, and cordis 4.2.0 (Dec 12) breaks its MCP client at boot ("cannot get property \"root\" without inject"); 0.2.2-rc.5 pins cordis ~4.1.0 and boots.
 
 ## 0.4.12
 

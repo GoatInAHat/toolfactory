@@ -1,5 +1,5 @@
 {
-  "toolfactoryVersion": "0.4.12",
+  "toolfactoryVersion": "0.4.13",
   "files": {
     ".agents/mcp/servers.json": {
       "sha256": "09ea6f67acacefa8901eaea338b1cedd86e99a1fdad21eecb89e502b69a10789",
