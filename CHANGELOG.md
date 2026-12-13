@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.4.13
+
+- Refresh the web scaffold's pins to match the official shadcn and Vite output (lucide-react ^1.91.0, shadcn ^4.24.1, @fontsource-variable/geist ^5.3.1, @types/node ^26.6.6, @vitejs/plugin-react ^6.3.0, oxlint ^1.94.0, vite ^8.4.0); the web scaffold drift validator failed for every generated tool until then.
+
 ## 0.4.12
 
 - Refresh the web scaffold's lucide-react dependency to ^1.77.0 to match the official shadcn output; the web scaffold drift validator failed for every generated tool until then.
